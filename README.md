@@ -12,9 +12,9 @@ For the partial fine-tuning I used 1000 images form the training split and one h
 
 - Salesforce/blip-image-captioning-base: https://huggingface.co/Salesforce/blip-image-captioning-base
 
--My fine-tuned BLIP Base model, trained for one epoch, text encoder updated (Visual encoder frozen)
+- My fine-tuned BLIP Base model, trained for one epoch, text encoder updated (Visual encoder frozen)
 
--omarsabri8756/blip-merged-lora-flickr-30k: https://huggingface.co/omarsabri8756/blip-merged-lora-flickr-30k
+- omarsabri8756/blip-merged-lora-flickr-30k: https://huggingface.co/omarsabri8756/blip-merged-lora-flickr-30k
 
 ## How to run
 
