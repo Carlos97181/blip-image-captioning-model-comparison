@@ -1,6 +1,6 @@
 # Image Captioning with BLIP with Flickr8k dataset
 
-This project compares three BLIP models using 1000 images from the Flickr8k dataset test split. Each row contains the image url and five human-written captions.
+This project compares three BLIP models using 1000 images from the Flickr8k dataset test split. Each row contains the image and five human-written captions.
 
 ## Dataset
 
