@@ -1,0 +1,13 @@
+datasets
+pandas
+matplotlib
+torch
+scikit-learn
+transformers==5.22.1
+sacrebleu
+rouge-score
+tqdm
+Pillow
+gdown
+accelerate
+ipython
