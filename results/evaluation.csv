@@ -1,0 +1,5 @@
+﻿Index,Model,BLEU-4,ROUGE-L F1
+0,BLIP Base,18.65,50.01
+1,BLIP Fine-tuned (1 epoch),22.97,50.59
+2,BLIP Fine-tuned (15 epochs),18.62,46.17
+3,BLIP Control (OmarSabri),34.91,59.38
